@@ -1,0 +1,41 @@
+{
+    "intro": {
+        "duration": 5000,
+        "center": [-2.9447627, 43.4168729],
+        "bearing":171,
+        "zoom": 10,
+        "pitch": 35
+    },
+
+    "gorliz": {
+        "duration": 5000,
+        "center": [-2.9437653361182003, 43.41531213227556], 
+        "bearing": 90,
+        "zoom": 15,
+        "pitch": 70
+    },
+
+    "barinatxe": {
+        "duration": 5000,
+        "center": [-3.0057413, 43.385277],
+        "bearing": 171,
+        "zoom": 14,
+        "pitch": 75
+    },
+ 
+    "arrigunaga": {
+        "bearing": 90,
+        "duration": 5000,
+        "center": [-3.018149, 43.3577296],
+        "zoom": 14,
+        "pitch": 60
+    },
+
+    "laga": {
+        "bearing": 180,
+        "duration": 5000,
+        "center": [-2.6581058, 43.4082259],
+        "zoom": 14
+    }
+
+}

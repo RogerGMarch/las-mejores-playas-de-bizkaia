@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playas de Bizkaia</title>
+    <link rel="stylesheet" href="https://api.tiles.mapbox.com/mapbox-gl-js/v2.10.0/mapbox-gl.css" />
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.0/mapbox-gl-geocoder.css" type="text/css" />
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" href="https://las-mejores-playas-de-bizkaia.pages.dev/assets/img/beach_with_umbrella.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://las-mejores-playas-de-bizkaia.pages.dev/assets/img/beach_with_umbrella.png">
+    
+    <style>
+        .mapboxgl-canvas {
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        }
+        .mapboxgl-canvas:focus {
+            outline: none;
+        }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+    <script>
+        WebFont.load({
+            google: {
+                families: ["Oswald:200,300,400,500,600,700"]
+            }
+        });
+    </script>
+</head>
+<body class="body">
+    <div class="page-wrap">
+        <div id="map" class="map"></div>
+        <div class="nav-wrap">
+            <nav class="nav__inner-wrap">
+                
+                <a href="#features" class="nav-item w-inline-block" id="features-button"></a>
+                <a href="#fenicia" class="nav-item w-inline-block" id="gorliz-button"></a>
+                <a href="#rincon-persa" class="nav-item w-inline-block" id="barinatxe-button"></a>
+                <a href="#rincon-persa" class="nav-item w-inline-block" id="arrigunaga-button"></a>
+                <a href="#cafe-arabia" class="nav-item w-inline-block" id="laga-button"></a>
+                <!-- Add more chapter buttons as needed -->
+            </nav>
+        </div>
+        <div id="features" class="features">
+            <div class="intro-section">
+                <h1 class="intro-title">Explora las mejores playas de Bizkaia con nuestro ranking interactivo</h1>
+                <p class="intro__sub-title">¿Qué hace que una playa sea perfecta? Para responder a esta pregunta, hemos combinado tecnología, datos abiertos y análisis de <strong>sentimientos</strong> para crear una <strong>guía interactiva </strong>única. 
+                    
+                    Hemos recopilado cientos de opiniones de visitantes a través de plataformas como Google Reviews</strong>, analizándolas con algoritmos avanzados de procesamiento del lenguaje natural para entender las <strong>emociones</strong> que transmiten: felicidad, frustración, sorpresa y más. </p>
+                <p>
+                        Además, hemos integrado datos clave sobre <strong> ocupación, calidad del aire y condiciones climáticas </strong> para ofrecerte una visión completa de cada playa. Todo esto se presenta en un mapa interactivo, donde podrás explorar playas categorizadas en niveles.
+                </p>
+                <div class="scroll-box">
+                    <p class="scroll-text">Haz clic en una playa para ver el ranking y informacion</p>
+                    <div class="scroll-arrow">📍</div>
+                </div>
+
+
+  
+            </div>
+
+            <div class="intro-section">
+                <h2 class="heading">Entendiendo el Ranking</h2>
+                <p class="intro__sub-title">Hemos clasificado las playas de Bizkaia en diferentes categorías, representadas por colores en el mapa.</p>
+                <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+                    <!-- Columna 1: Satisfactoria -->
+                    <div style="width: 30%; text-align: center;">
+                        <div class="tier-color tier-color--green-dark" style="width: 30px; height: 30px; margin: 0 auto; border-radius: 5px;"></div>
+                        <h3 class="tier-name" style="margin-top: 10px;">Satisfactoria</h3>
+                        <p class="tier-description" style="margin-top: 5px;">Mejor valoradas, donde los visitantes han tenido las mejores experiencias.</p>
+                    </div>
+                    <!-- Columna 2: Aceptable -->
+                    <div style="width: 30%; text-align: center;">
+                        <div class="tier-color tier-color--green-light" style="width: 30px; height: 30px; margin: 0 auto; border-radius: 5px;"></div>
+                        <h3 class="tier-name" style="margin-top: 10px;">Aceptable</h3>
+                        <p class="tier-description" style="margin-top: 5px;">Playas agradables, con algunas áreas de oportunidad para mejorar.</p>
+                    </div>
+                    <!-- Columna 3: Regular -->
+                    <div style="width: 30%; text-align: center;">
+                        <div class="tier-color tier-color--yellow" style="width: 30px; height: 30px; margin: 0 auto; border-radius: 5px;"></div>
+                        <h3 class="tier-name" style="margin-top: 10px;">Regular</h3>
+                        <p class="tier-description" style="margin-top: 5px;">Podrían mejorar en algunos aspectos o donde las experiencias no han sido tan positivas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="intro-section">
+                <h2 class="heading">¿Cuáles son las Mejores Playas?</h2>
+                <p class="intro__sub-title">
+                    A continuación, descubrirás las playas mejor valoradas de Bizkaia, clasificadas como <strong>Satisfactorias</strong>. Haz scroll para viajar virtualmente a cada una de ellas y explorar lo que las hace especiales. ¡Prepárate para un recorrido interactivo a través de las mejores playas de la región!
+                </p>
+            </div>
+            
+            
+            
+            
+            <!-- Sections will be loaded here -->
+        </div>
+    </div>
+    <script src="https://api.tiles.mapbox.com/mapbox-gl-js/v3.1.0/mapbox-gl.js"></script>
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.0/mapbox-gl-geocoder.min.js"></script>
+    <script src="src/map.js"></script>
+    <script src="src/scroll.js"></script>
+    <script src="src/load-sections.js"></script>
+
+    
+</body>
+</html>
